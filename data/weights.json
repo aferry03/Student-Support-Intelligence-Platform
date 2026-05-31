@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "lastTrained": "2025-11-24T19:32:58.046Z",
+  "bias": -1.5975376846045648,
+  "weights": {
+    "keyword_wellbeing": 2.500000000114076,
+    "keyword_attendance": 2.000000001295517,
+    "keyword_progress": 1.9855036909752675,
+    "keyword_adjustment": 2.500000000019186,
+    "keyword_other": 1.4878334815386316,
+    "urgent_words": 1.2000000000858824,
+    "negative_words": 0.8000000001685239,
+    "student_present": 1.0000000005239582,
+    "has_student_id": 0.5000000005239557,
+    "pastoral_recipient": 1.5000000005239582,
+    "late_night": 0.30000000000000215,
+    "has_time_ref": 0.3000000005229842,
+    "high_importance": 0.7000000000859462,
+    "exclamation_count": 0.2
+  },
+  "categoryWeights": {
+    "wellbeing": {
+      "keyword_wellbeing": 3,
+      "negative_words": 1.5,
+      "urgent_words": 1
+    },
+    "attendance": {
+      "keyword_attendance": 3,
+      "has_time_ref": 1
+    },
+    "progress": {
+      "keyword_progress": 3,
+      "has_time_ref": 0.8
+    },
+    "adjustment": {
+      "keyword_adjustment": 3
+    },
+    "other": {
+      "keyword_other": 2
+    },
+    "not_relevant": {}
+  }
+}

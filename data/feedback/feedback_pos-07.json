@@ -1,0 +1,24 @@
+{
+  "emailId": "pos-07",
+  "features": {
+    "keyword_wellbeing": 2,
+    "keyword_attendance": 1,
+    "keyword_progress": 4,
+    "keyword_adjustment": 0,
+    "keyword_other": 1,
+    "urgent_words": 0,
+    "negative_words": 2,
+    "exclamation_count": 0,
+    "student_present": 1,
+    "has_student_id": 1,
+    "pastoral_recipient": 1,
+    "late_night": 0,
+    "has_time_ref": 1,
+    "high_importance": 1
+  },
+  "predictedDecision": "relevant",
+  "predictedCategory": "progress",
+  "actualDecision": "relevant",
+  "actualCategory": "progress",
+  "timestamp": "2025-11-24T19:30:20.751Z"
+}

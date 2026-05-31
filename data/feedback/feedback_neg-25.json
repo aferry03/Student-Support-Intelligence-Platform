@@ -1,0 +1,24 @@
+{
+  "emailId": "neg-25",
+  "features": {
+    "keyword_wellbeing": 0,
+    "keyword_attendance": 0,
+    "keyword_progress": 0,
+    "keyword_adjustment": 0,
+    "keyword_other": 0,
+    "urgent_words": 0,
+    "negative_words": 0,
+    "exclamation_count": 0,
+    "student_present": 0,
+    "has_student_id": 0,
+    "pastoral_recipient": 0,
+    "late_night": 0,
+    "has_time_ref": 0,
+    "high_importance": 0
+  },
+  "predictedDecision": "not_relevant",
+  "predictedCategory": "not_relevant",
+  "actualDecision": "not_relevant",
+  "actualCategory": "not_relevant",
+  "timestamp": "2025-11-24T19:30:20.859Z"
+}
